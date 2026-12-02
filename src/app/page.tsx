@@ -1,9 +1,5 @@
-const Home = () => {
-  return (
-    <div className="flex h-screen w-screen items-center justify-center">
-      Hello World
-    </div>
-  );
-};
+import Home from "@/components/home/Home";
 
-export default Home;
+export default function Page() {
+  return <Home />;
+}
